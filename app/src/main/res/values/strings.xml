@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Punjab Club</string>
+
+    <!-- Login Screen Hindi -->
+    <string name="hi_play_games">गेम खेलें</string>
+    <string name="hi_make_friends">दोस्त बनाएं</string>
+    <string name="hi_login_fb">Facebook से Login</string>
+    <string name="hi_login_gmail">Gmail से Login</string>
+    <string name="hi_login_mobile">Mobile Number से Login</string>
+    <string name="hi_bottom_tagline">गेम खेलें  •  चैट करें और दोस्त बनाएं</string>
+    <string name="hi_by_punjab_club">पंजाब क्लब द्वारा</string>
+
+    <!-- Login Screen English -->
+    <string name="en_play_games">Play Games</string>
+    <string name="en_make_friends">Make Friends</string>
+    <string name="en_login_fb">Login with Facebook</string>
+    <string name="en_login_gmail">Login with Gmail</string>
+    <string name="en_login_mobile">Login with Mobile</string>
+    <string name="en_bottom_tagline">Play Games  •  Chat &amp; Make Friends</string>
+    <string name="en_by_punjab_club">By Punjab Club</string>
+
+    <!-- Shared -->
+    <string name="lang_hindi">हिंदी</string>
+    <string name="lang_english">English</string>
+    <string name="label_or">OR</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_hero_mascot">Punjab Club cheerful lion mascot wearing a yellow turban with two smiling kids holding a game controller and dice</string>
+    <string name="cd_golden_temple">Golden Temple Sri Harmandir Sahib illuminated over the sacred pool at twilight</string>
+    <string name="cd_emblem">Punjab Club emblem</string>
+</resources>

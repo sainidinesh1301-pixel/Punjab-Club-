@@ -1,0 +1,6 @@
+{
+  "name": "Punjab Club",
+  "description": "Bilingual Hindi and English Punjab Club app for playing games, chatting, and making friends with Golden Temple branding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
