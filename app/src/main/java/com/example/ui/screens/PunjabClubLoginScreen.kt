@@ -714,10 +714,22 @@ fun PunjabClubLoginScreen(
 
                 Spacer(modifier = Modifier.height(14.dp))
 
-                // Very bottom: ONLY Hindi / English switcher directly underneath the agreement row!
+                // Very bottom: Hindi / English switcher directly underneath the agreement row!
                 LanguageTogglePill(
                     isHindi = isHindi,
                     onSetLanguage = onSetLanguage
+                )
+
+                Spacer(modifier = Modifier.height(8.dp))
+
+                Text(
+                    text = stringResource(R.string.login_version_label),
+                    color = PureWhite.copy(alpha = 0.80f),
+                    fontFamily = PoppinsFontFamily,
+                    fontWeight = FontWeight.SemiBold,
+                    fontSize = 12.sp,
+                    letterSpacing = 0.6.sp,
+                    modifier = Modifier.testTag("login_version_label")
                 )
             }
         }

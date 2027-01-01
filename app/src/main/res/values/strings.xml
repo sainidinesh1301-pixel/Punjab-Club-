@@ -23,6 +23,7 @@
     <string name="lang_hindi">हिंदी</string>
     <string name="lang_english">English</string>
     <string name="label_or">OR</string>
+    <string name="login_version_label">Version 2</string>
 
     <!-- Content descriptions -->
     <string name="cd_hero_mascot">Punjab Club cheerful lion mascot wearing a yellow turban with two smiling kids holding a game controller and dice</string>
